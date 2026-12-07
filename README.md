@@ -44,7 +44,7 @@ In these rebuilds I write the code; Claude mentors and ChatGPT/Codex review. Whe
 
 | Project | What I did |
 |---|---|
-| [ScriptRunner](https://github.com/zvdas/script-runner) | Rebuilding my ThinkTac tool as an emulator-first Firestore CLI: safe-target defaults, full validation before any write, atomic file updates, two rounds of code review. Follow along in the [journey log](https://github.com/zvdas/script-runner/blob/main/JOURNEY.md) and the first [article](https://medium.com/@zvdas/the-safe-target-should-be-the-default-lessons-from-a-5-day-cli-rebuild-a2275c5d4bac). |
+| [ScriptRunner](https://github.com/zvdas/script-runner) | A Node.js CLI for maintaining Firestore documents and collections safely: it targets the local emulator by default, validates every record before writing, and keeps generated document IDs stable across runs. Built in public, with every decision and mistake in the journey log and the first article. Follow along in the [journey log](https://github.com/zvdas/script-runner/blob/main/JOURNEY.md) and the first [article](https://medium.com/@zvdas/the-safe-target-should-be-the-default-lessons-from-a-5-day-cli-rebuild-a2275c5d4bac). |
 | [Employee Salary Management System](https://github.com/zvdas/EmployeeSalaryManagementSystem) | Analysed the requirements and reviewed the architecture for a take-home assignment; AI agents implemented it, as documented in the repo. |
 | [NeetCode Submissions](https://github.com/zvdas/neetcode-submissions) | Ongoing data structures and algorithms practice. |
 
